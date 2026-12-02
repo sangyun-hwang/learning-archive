@@ -185,6 +185,7 @@
 ## Architecture
 
 - [패턴과 아키텍처](패턴/Pattern.md)
+- [CRDT: 동시에 수정한 데이터를 같은 상태로 병합하기](FE/CRDT.md)
 
 ## Certificate
 
