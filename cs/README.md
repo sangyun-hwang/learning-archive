@@ -153,6 +153,7 @@
 - [Jev: 텍스트 생성 대신 구조화된 판단을 반환하는 AI](AI/Jev.md)
 - [LLM Guardrails](AI/LLMGuardrails.md)
 - [AI 슬롭: 생성 여부보다 콘텐츠의 품질과 가치](AI/AISlop.md)
+- [AI 생성 콘텐츠의 출처와 C2PA](AI/C2PA.md)
 - [에이전트 Sandbox: 실행 환경의 접근 범위 제한하기](AI/AgentSandbox.md)
 - [LLM Wiki와 Second Brain](AI/LLMWiki.md)
 - [Grill Me: 구현 전에 설계 결정 명확히 하기](AI/GrillMe.md)

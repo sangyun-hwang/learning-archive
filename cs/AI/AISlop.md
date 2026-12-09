@@ -42,6 +42,7 @@ AI를 활용하더라도 사실을 확인하고 독자에게 필요한 설명과
 
 ## 참고
 
+- [AI 생성 콘텐츠의 출처와 C2PA](C2PA.md)
 - [American Dialect Society: Slop 정의](https://americandialect.org/wp-content/uploads/2026/01/2025-Word-of-the-Year-PRESS-RELEASE.pdf)
 - [Google: 생성형 AI 콘텐츠 사용 안내](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/)
 - [Google: 검색 스팸 정책](https://developers.google.com/search/docs/essentials/spam-policies)
