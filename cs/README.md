@@ -157,6 +157,7 @@
 - [AI Abstention: 근거가 부족할 때 답변 보류하기](AI/AIAbstention.md)
 - [AI의 아첨(Sycophancy): 동의보다 근거](AI/AISycophancy.md)
 - [LLM 평가(Evals): 기대 행동을 반복해서 검증하기](AI/LLMEvals.md)
+- [지속 학습: 새 능력을 배우면서 기존 능력 유지하기](AI/ContinualLearning.md)
 - [에이전트 Sandbox: 실행 환경의 접근 범위 제한하기](AI/AgentSandbox.md)
 - [LLM Wiki와 Second Brain](AI/LLMWiki.md)
 - [Grill Me: 구현 전에 설계 결정 명확히 하기](AI/GrillMe.md)
