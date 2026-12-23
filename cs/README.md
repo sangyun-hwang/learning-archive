@@ -171,6 +171,7 @@
 
 ## Development Tools
 
+- [API와 SDK의 차이](Tools/APIAndSDK.md)
 - [Git Worktree와 Branch의 차이](Tools/GitWorktree.md)
 - [uvx](Tools/uvx.md)
 
