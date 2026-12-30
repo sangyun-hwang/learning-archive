@@ -157,6 +157,7 @@
 - [AI Abstention: 근거가 부족할 때 답변 보류하기](AI/AIAbstention.md)
 - [과적합과 할루시네이션](AI/OverfittingHallucination.md)
 - [Test-Time Compute (추론 시점 연산)](AI/TestTimeCompute.md)
+- [Computer Use와 Skydive](AI/ComputerUseSkydive.md)
 - [AI의 아첨(Sycophancy): 동의보다 근거](AI/AISycophancy.md)
 - [LLM 평가(Evals): 기대 행동을 반복해서 검증하기](AI/LLMEvals.md)
 - [지속 학습: 새 능력을 배우면서 기존 능력 유지하기](AI/ContinualLearning.md)
